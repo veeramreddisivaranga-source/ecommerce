@@ -1,0 +1,185 @@
+{
+  "furniture": [
+    {
+      "id": "1",
+      "name": "COOKING",
+      "product": "12 products",
+      "image": "src/assets/s1.png"
+    },
+    {
+      "id": "2",
+      "name": "FURNITURE",
+      "product": "33 products",
+      "image": "src/assets/s2.png"
+    },
+    {
+      "id": "3",
+      "name": "CLOCKS",
+      "product": "15 products",
+      "image": "src/assets/s3.png"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Nerd wooden chair",
+      "price": 599,
+      "image": "/src/assets/img1.png"
+    },
+    {
+      "id": "2",
+      "name": "wooden naive chair",
+      "price": 499,
+      "image": "/src/assets/img2.png"
+    },
+    {
+      "id": "3",
+      "name": "Eames loung chair",
+      "price": 399,
+      "image": "/src/assets/img3.png"
+    },
+    {
+      "id": "4",
+      "name": "wooden single drawer",
+      "price": 299,
+      "image": "/src/assets/img4.png"
+    }
+  ],
+  "items": [
+    {
+      "id": "1",
+      "name": "Nerd wooden chair",
+      "price": 599,
+      "image": "/src/assets/img5.png"
+    },
+    {
+      "id": "2",
+      "name": "wooden naive chair",
+      "price": 499,
+      "image": "/src/assets/img6.png"
+    },
+    {
+      "id": "3",
+      "name": "Eames loung chair",
+      "price": 399,
+      "image": "/src/assets/img7.png"
+    },
+    {
+      "id": "4",
+      "name": "wooden single drawer",
+      "price": 299,
+      "image": "/src/assets/img8.png"
+    }
+  ],
+  "magazine": [
+    {
+      "name": "Seating collection inspiration by modern",
+      "image": "/src/assets/m1.png",
+      "id": "4286"
+    },
+    {
+      "name": "Creative water features and exteror",
+      "image": "/src/assets/m2.png",
+      "id": "cced"
+    },
+    {
+      "name": "Functional seat for IT folks",
+      "image": "/src/assets/m3.png",
+      "id": "f4f3"
+    }
+  ],
+  "shop": [
+    {
+      "id": "1",
+      "name": "Eames loung chair",
+      "price": 399,
+      "image": "/src/assets/shop/img1-shop.png"
+    },
+    {
+      "id": "2",
+      "name": "Eames loung chair",
+      "price": 399,
+      "image": "/src/assets/shop/img2-shop.jpg"
+    },
+    {
+      "id": "3",
+      "name": "Eames loung chair",
+      "price": 399,
+      "image": "/src/assets/shop/img3-shop.jpg"
+    },
+    {
+      "id": "4",
+      "name": "Eames loung chair",
+      "price": 399,
+      "image": "/src/assets/shop/img4-shop.jpg"
+    },
+    {
+      "id": "5",
+      "name": "Eames loung chair",
+      "price": 399,
+      "image": "/src/assets/shop/img5-shop.jpg"
+    },
+    {
+      "id": "6",
+      "name": "Eames loung chair",
+      "price": 399,
+      "image": "/src/assets/shop/img6-shop.jpg"
+    },
+    {
+      "id": "3",
+      "name": "Eames loung chair",
+      "price": 399,
+      "image": "/src/assets/shop/img7-shop.jpg"
+    },
+    {
+      "id": "4",
+      "name": "Eames loung chair",
+      "price": 399,
+      "image": "/src/assets/shop/img4-shop.jpg"
+    }
+  ],
+  "Registoration": [
+    {
+      "id": "9b8d",
+      "name": "Sivaranga Veeramreddi",
+      "email": "verramreddisivaranga@gmail.com",
+      "mobile": "9490242347",
+      "password": "Siva@123",
+      "confirmpassword": "Siva@123"
+    },
+    {
+      "id": "aa32",
+      "name": "suresh",
+      "email": "suresh@gmail.com",
+      "mobile": "6304721133",
+      "password": "Suresh@123",
+      "confirmpassword": "Suresh@123"
+    },
+    {
+      "id": "f935",
+      "name": "mani",
+      "email": "mani@gmail.com",
+      "mobile": "9490242347",
+      "password": "mani@2004",
+      "confirmpassword": "mani@2004"
+    },
+    {
+      "id": "ad1a",
+      "email": "mani@gmail.com",
+      "password": "mani@2004"
+    },
+    {
+      "id": "a02e",
+      "name": "manikanta",
+      "email": "m@gmail.com",
+      "mobile": "8374762722",
+      "password": "Mani@123",
+      "confirmpassword": "Mani@123"
+    },
+    {
+      "id": "010b",
+      "email": "m@gmail.com",
+      "password": "Mani@123"
+    }
+  ]
+}
